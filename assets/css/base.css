@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    box-sizing: border-box;
+}
+
+/* Font Integral CF (Dành cho Tiêu đề) */
+@import url(https://db.onlinewebfonts.com/c/e5cf4323214de97c3428d64ece016410?family=Integral+CF); 
+@font-face {
+    font-family: "Integral CF";
+    src: url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.svg#Integral CF")format("svg");
+}
+
+/* Font Satoshi (Dành cho Văn bản thường) */
+@import url(https://db.onlinewebfonts.com/c/2bf16335573007d828f4197c2b884c04?family=Satoshi); 
+@font-face {
+    font-family: "Satoshi";
+    src: url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.eot");
+    src: url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.svg#Satoshi")format("svg");
+}
+
+/* Áp dụng Satoshi cho toàn bộ trang (văn bản thường) */
+body {
+    font-family: 'Satoshi', sans-serif;
+}
+
+/* Áp dụng Integral CF cho các tiêu đề lớn */
+h1, h2, h3, h4, h5, h6, .title-main, .headline {
+    font-family: 'Integral CF', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+html{
+    /* 10px */
+   font-size: 62.5%;
+   line-height: 1.6rem;
+   overflow-x: hidden;
+}
+
+li {
+   list-style: none;
+}
+
+a {
+   text-decoration: none;
+   color: var(--text-color);
+}
+
+:root {
+    --primary-color: #000000;
+    --secondary-color: #F0F0F0;
+    --third-color: #F0EEED;
+    --white-color: #FFFFFF;
+    --text-color: #000000;
+    --subText-color: rgb(0, 0, 0, 0.6);
+    --holderText-color: rgb(0, 0, 0, 0.4);
+}
+
+
+h1 {
+    font-size: 6.4rem;
+    font-weight: bold;
+    line-height: 6.4rem;
+}
+
+h2 {
+    font-size: 4.8rem;
+    font-weight: bold;
+    line-height: 100%;
+}
+
+h3 {
+    font-size: 4.0rem;
+    font-weight: bold;
+    line-height: 100%;
+}
+
+h4 {
+    font-size: 3.2rem;
+    font-weight: bold;
+    line-height: 100%;
+}
+
+p {
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 2.2rem;
+}
+
+p.btn {
+    font-size: 1.6rem;
+    font-weight: medium;
+    line-height: 100%;
+}
+
+p.title {
+    font-size: 4.0rem;
+    font-weight: bold;
+    line-height: 100%;
+}
+
+p.card-title {
+    font-size: 2.0rem;
+    font-weight: bold;
+    line-height: 100%;
+}
+
+p.card-price {
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+p.filter-card {
+    font-size: 3.6rem;
+    font-weight: 700;
+}
+
+span {
+    color: var(--subText-color);
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 3.6rem;
+        line-height: 4.0rem;
+    }
+
+    h2 {
+        font-size: 3.0rem;
+        line-height: 3.4rem;
+    }
+
+    h3 {
+        font-size: 2.8rem;
+        line-height: 3.2rem;
+    }
+
+    h4 {
+        font-size: 2.4rem;
+        line-height: 2.8rem;
+    }
+
+    p {
+        font-size: 1.4rem;
+        line-height: 2rem;
+    }
+
+    p.card-title {
+        font-size: 1.8rem;
+    }
+
+    p.card-price,
+    p.title,
+    p.filter-card {
+        font-size: 2.8rem;
+    }
+}
